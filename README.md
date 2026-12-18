@@ -1,4 +1,4 @@
-# <img src=".claude-plugin/icon.png" width="32" height="32" align="bottom" alt="Eddie icon"> Eddie
+<h1><img src=".claude-plugin/title.png" height="48" alt="Eddie"></h1>
 
 > Eddie, your caddie for long Claude sessions.
 
