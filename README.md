@@ -6,10 +6,10 @@ Eddie is a side pane, not an assistant: it lists the prompts you gave
 Claude this session and shows Claude's answer to the one you pick. It never
 writes an answer of its own.
 
-**Built spec-first:** every behaviour is an EARS requirement in
-[`SPEC.md`](https://github.com/vnsamy-code/eddie-cc-plugin/blob/main/SPEC.md),
-162 in all, 154 named by ID in test titles, with 1,378 tests and the pane
-drawn on the terminal, desktop, VS Code and mobile surfaces.
+Everything Eddie does is captured in
+[`SPEC.md`](https://github.com/vnsamy-code/eddie-cc-plugin/blob/main/SPEC.md):
+162 EARS requirements, 154 named by ID in test titles, and 1,378 tests
+with the pane drawn on the terminal, desktop, VS Code and mobile surfaces.
 
 ## Quick start
 
