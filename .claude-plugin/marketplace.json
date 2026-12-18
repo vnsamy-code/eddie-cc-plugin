@@ -1,0 +1,6 @@
+{
+  "name": "eddie",
+  "description": "A side pane listing your prompts this session. Pick one to reread Claude's answer. Eddie only shows what Claude said; it never answers anything itself and adds nothing to the chat.",
+  "owner": { "name": "Vignesh" },
+  "plugins": [{ "name": "eddie", "source": "./" }]
+}
